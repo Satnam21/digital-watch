@@ -1,0 +1,92 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+/* Wrapper */
+.mainWrapper {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  border-radius: 20px;
+  width: 400px;
+  padding: 40px 30px;
+  text-align: center;
+  color: #fff;
+  transition: all 0.4s ease;
+}
+
+/* Hover effect */
+.mainWrapper:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+}
+
+/* Header */
+.header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #ffdd57;
+  letter-spacing: 1px;
+}
+
+/* Timeholder */
+.timeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+/* Icons */
+.timeOptions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.timeOptions i {
+  font-size: 62px;
+  padding: 12px;
+  border-radius: 50%;
+  color: #ddd;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  position: relative;
+}
+
+/* Display Time */
+#clock {
+  font-size: 50px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #fff;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+}
+
+/* Glow animation */
+@keyframes glow {
+  0% {
+    text-shadow: 0 0 10px #ffdd57, 0 0 20px #ffdd57;
+  }
+  100% {
+    text-shadow: 0 0 20px #ffdd57, 0 0 40px #ffdd57;
+  }
+}
+
+.display #clock {
+  animation: glow 1.5s ease-in-out infinite alternate;
+}
